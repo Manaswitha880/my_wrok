@@ -1,0 +1,4 @@
+heoooogit checkout master
+git merge test
+git checkout master
+git merge test
